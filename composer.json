@@ -1,0 +1,22 @@
+{
+    "name": "anteo/yii2-validators",
+    "description": "Validators for Yii Framework 2.0",
+    "keywords": ["yii2", "validator", "codice fiscale", "partita IVA"],
+    "type": "yii2-extension",
+    "license": "BSD 3-Clause",
+    "authors": [
+        {
+            "name": "Pietro Bardone",
+            "email": "pietro.bardone@gruppoanteo.it",
+            "homepage": "https://anteocoop.it"
+        }
+    ],
+    "require": {
+        "yiisoft/yii2": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "anteo\\validators\\": ""
+        }
+    }
+}
